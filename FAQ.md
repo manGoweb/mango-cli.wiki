@@ -16,3 +16,8 @@ You didn't complete the installation properly. Please reinstall.
 ## I did update Node.js and mango-cli doesn't work
 
 Different Node versions aren't binary compatible (yet) so all native dependencies will break and need to be recompiled against used version. The quickest way is to reinstall mango-cli after every Node update.
+
+## How to use multiple version of mango-cli 
+
+- you can install specific version of mango-cli as a project dependency, then run in from [package.json scripts](https://docs.npmjs.com/misc/scripts).
+- or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
