@@ -9,7 +9,7 @@ npm uninstall -g mango-cli
 npm install -g mango-cli
 ```
 
-## Installation failed first time, then worked but mango-cli doesn't build
+## Installation failed first time, then worked but mango build doesn't
 
 You didn't complete the installation properly. Please reinstall.
 
