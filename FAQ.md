@@ -1,6 +1,6 @@
 Recent issues, problems and questions
 
-## How to upgrade the mango-cli
+## How to upgrade or reinstall the mango-cli
 
 Because of native dependencies update often breaks and the best way is to install a fresh copy
 
@@ -8,6 +8,10 @@ Because of native dependencies update often breaks and the best way is to instal
 npm uninstall -g mango-cli
 npm install -g mango-cli
 ```
+
+## Installation failed first time, then worked but mango-cli doesn't build
+
+You didn't complete the installation properly. Please reinstall.
 
 ## I did update Node.js and mango-cli doesn't work
 
