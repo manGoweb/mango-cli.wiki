@@ -19,5 +19,5 @@ Different Node versions aren't binary compatible (yet) so all native dependencie
 
 ## How to use multiple version of mango-cli 
 
-- you can install specific version of mango-cli as a project dependency, then run in from [package.json scripts](https://docs.npmjs.com/misc/scripts).
+- you can install any specific version of mango-cli as a project dependency, then run it from [package.json scripts](https://docs.npmjs.com/misc/scripts).
 - or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
