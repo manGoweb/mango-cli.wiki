@@ -21,3 +21,11 @@ Different Node versions aren't binary compatible (yet) so all native dependencie
 
 - you can install any specific version of mango-cli as a project dependency `npm install --save mango-cli@v1.3.0`, then run it from [package.json scripts](https://docs.npmjs.com/misc/scripts).
 - or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
+
+# Errors
+
+## JavaScript runtime
+
+### Uncaught ReferenceError: require is not defined
+
+You're probably mixing ES6 modules `import, export` with CommonJS `require()` together, which is not supported. Please use only one system. We prefer the [ES6 modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) as it's a standard.
