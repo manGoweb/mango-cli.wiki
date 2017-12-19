@@ -1,4 +1,7 @@
-Recent issues, problems and questions
+* [Common questions and troubles](#common-questions-and-troubles)
+* [Errors](#errors)
+
+# Common questions and troubles
 
 ## How to upgrade or reinstall the mango-cli
 
