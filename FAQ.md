@@ -31,4 +31,4 @@ Different Node versions aren't binary compatible (yet) so all native dependencie
 
 ### Uncaught ReferenceError: require is not defined
 
-You're probably mixing ES6 modules `import, export` with CommonJS `require()` together, which is not supported. Please use only one system. We prefer the [ES6 modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) as it's a standard.
+You're probably mixing ES modules `import, export` with CommonJS `require()` together, which is not supported. Please use only one system. We prefer the [ES modules](https://rollupjs.org/#es-module-syntax) as it's a standard.
