@@ -20,6 +20,16 @@ You didn't complete the installation properly. Please reinstall.
 
 Different Node versions aren't binary compatible (yet) so all native dependencies will break and need to be recompiled against used version. The quickest way is to reinstall mango-cli after every Node update.
 
+Example error message (different Node.js version and OS type):
+```
+Message:
+    Missing binding mango-cli/node_modules/node-sass/vendor/linux-x64-57/binding.node
+Node Sass could not find a binding for your current environment: Linux 64-bit with Node.js 8.x
+
+Found bindings for the following environments:
+  - Windows 64-bit with Node.js 9.x
+```
+
 ## How to use multiple versions of mango-cli 
 
 Just choose one of these:
