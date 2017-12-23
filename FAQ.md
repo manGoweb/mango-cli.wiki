@@ -20,10 +20,13 @@ You didn't complete the installation properly. Please reinstall.
 
 Different Node versions aren't binary compatible (yet) so all native dependencies will break and need to be recompiled against used version. The quickest way is to reinstall mango-cli after every Node update.
 
-## How to use multiple version of mango-cli 
+## How to use multiple versions of mango-cli 
 
-- you can install any specific version of mango-cli as a project dependency `npm install --save mango-cli@v1.3.0`, then run it from [package.json scripts](https://docs.npmjs.com/misc/scripts).
-- or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
+Just choose one of these:
+
+- A. Use [npx](https://www.npmjs.com/package/npx) like: `npx mango-cli@v1.3.0 build` (npx is bundled with npm@5.2.0+)
+- B. You can install any specific version of mango-cli as a project dependency `npm install --save mango-cli@v1.3.0`, then run it from [package.json scripts](https://docs.npmjs.com/misc/scripts).
+- C. Or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
 
 # Errors
 
