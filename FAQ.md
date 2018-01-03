@@ -45,3 +45,11 @@ Just choose one of these:
 ### Uncaught ReferenceError: require is not defined
 
 You're probably mixing ES modules `import, export` with CommonJS `require()` together, which is not supported. Please use only one system. We prefer the [ES modules](https://rollupjs.org/#es-module-syntax) as it's a standard.
+
+### Uncaught ReferenceError: regeneratorRuntime is not defined
+
+Async functions and generators are great, but they still needs a polyfill to work. Include [babel-polyfill](http://babeljs.io/docs/usage/polyfill/) before your main application script on a [CDN](https://cdnjs.com/libraries/babel-polyfill) like so:
+```html
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/6.26.0/polyfill.min.js"></script>
+<script defer src="/scripts/index.js"></script>
+```
