@@ -35,8 +35,9 @@ Found bindings for the following environments:
 Just choose one of these:
 
 - A. Use [npx](https://www.npmjs.com/package/npx) like: `npx mango-cli@v1.3.0 build` (npx is bundled with npm@5.2.0+)
-- B. You can install any specific version of mango-cli as a project dependency `npm install --save mango-cli@v1.3.0`, then run it from [package.json scripts](https://docs.npmjs.com/misc/scripts).
-- C. Or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
+- B. Use a Docker wrapper https://github.com/manGoweb/mango-cli-wrapper
+- C. You can install any specific version of mango-cli as a project dependency `npm install --save mango-cli@v1.3.0`, then run it from [package.json scripts](https://docs.npmjs.com/misc/scripts).
+- D. Or you can have multiple Node versions with different global modules and switch between them using https://github.com/creationix/nvm
 
 
 # Errors
