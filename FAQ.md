@@ -30,6 +30,14 @@ Found bindings for the following environments:
   - Windows 64-bit with Node.js 9.x
 ```
 
+## Common problems during installation
+
+```
+Error: Can't find Python executable "python", you can set the PYTHON env variable.
+```
+
+Required system dependencies are missing, consult the [Requierements section](https://github.com/manGoweb/mango-cli#requirements) in the README.
+
 ## How to use multiple versions of mango-cli 
 
 Just choose one of these:
